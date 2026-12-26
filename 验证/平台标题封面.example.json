@@ -1,0 +1,96 @@
+{
+  "platforms": [
+    {
+      "id": "P1",
+      "platform": "bilibili",
+      "format": "video",
+      "title": "雨停了，屋顶为什么还在往下滴水？"
+    },
+    {
+      "id": "P2",
+      "platform": "xhs",
+      "format": "video",
+      "title": "顶楼漏雨，先看排水口有没有堵住"
+    },
+    {
+      "id": "P3",
+      "platform": "douyin",
+      "format": "video",
+      "title": "排水口里的这团树叶，堵住了整条水槽"
+    },
+    {
+      "id": "P4",
+      "platform": "shipinhao",
+      "format": "video",
+      "title": "屋顶积水时，哪种情况要请物业来查？"
+    },
+    {
+      "id": "P5",
+      "platform": "youtube",
+      "format": "video",
+      "title": "屋顶排水口如何影响雨水的流向"
+    },
+    {
+      "id": "P6",
+      "platform": "youtube",
+      "format": "shorts",
+      "title": "雨停了，水还在往里走"
+    }
+  ],
+  "covers": [
+    {
+      "owner": "P1",
+      "slot": "main",
+      "ratio": "4:3",
+      "file": "交付/封面/bilibili/main.png"
+    },
+    {
+      "owner": "P1",
+      "slot": "wide",
+      "ratio": "16:9",
+      "file": "交付/封面/bilibili/wide.png"
+    },
+    {
+      "owner": "P2",
+      "slot": "note",
+      "ratio": "4:3",
+      "file": "交付/封面/xhs/note.png"
+    },
+    {
+      "owner": "P3",
+      "slot": "vertical",
+      "ratio": "3:4",
+      "file": "交付/封面/douyin/vertical.png"
+    },
+    {
+      "owner": "P3",
+      "slot": "horizontal",
+      "ratio": "4:3",
+      "file": "交付/封面/douyin/horizontal.png"
+    },
+    {
+      "owner": "P4",
+      "slot": "profile",
+      "ratio": "3:4",
+      "file": "交付/封面/shipinhao/profile.png"
+    },
+    {
+      "owner": "P4",
+      "slot": "share",
+      "ratio": "4:3",
+      "file": "交付/封面/shipinhao/share.png"
+    },
+    {
+      "owner": "P5",
+      "slot": "thumbnail",
+      "ratio": "16:9",
+      "file": "交付/封面/youtube/thumbnail.png"
+    },
+    {
+      "owner": "P6",
+      "slot": "shorts",
+      "ratio": "9:16",
+      "file": "交付/封面/youtube_shorts/shorts.png"
+    }
+  ]
+}

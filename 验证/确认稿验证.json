@@ -1,0 +1,184 @@
+{
+  "guide_sha256": "44928bcce49ba31fa63639b4b067cb514a808ee52a19f0666b0432f74af09168",
+  "calls": {
+    "sample": "显存实验。尺寸与标题按确认稿，图片为纯色测试夹具。",
+    "config": {
+      "platforms": [
+        "bilibili",
+        "xhs"
+      ],
+      "preferences": {
+        "bilibili": "面对熟悉本地模型的用户，突出同条件对照",
+        "xhs": "面向第一次遇到错误的人，突出设置入口"
+      }
+    },
+    "events": [
+      {
+        "tool": "get_cover_plan",
+        "args": {
+          "project": "projects/显存实验",
+          "orientation": "landscape"
+        },
+        "response": {
+          "plan_id": "c26b054d686743f8844e5bf034a2d542",
+          "platforms": [
+            {
+              "id": "P1",
+              "platform": "bilibili",
+              "format": "video",
+              "preference": "面对熟悉本地模型的用户，突出同条件对照"
+            },
+            {
+              "id": "P2",
+              "platform": "xhs",
+              "format": "video",
+              "preference": "面向第一次遇到错误的人，突出设置入口"
+            }
+          ],
+          "slots": [
+            {
+              "owner": "P1",
+              "slot": "main",
+              "ratio": "4:3",
+              "id": "S1"
+            },
+            {
+              "owner": "P1",
+              "slot": "wide",
+              "ratio": "16:9",
+              "id": "S2"
+            },
+            {
+              "owner": "P2",
+              "slot": "note",
+              "ratio": "4:3",
+              "id": "S3"
+            }
+          ],
+          "existing": [],
+          "missing": []
+        },
+        "bytes": 1480
+      },
+      {
+        "tool": "preview_cover_feed",
+        "args": {
+          "plan_id": "c26b054d686743f8844e5bf034a2d542",
+          "slot": "S1",
+          "title": "同一张显卡，为什么 8K 能跑、32K 就爆显存？",
+          "file": "交付/封面/bilibili/主图.jpg"
+        },
+        "response": {
+          "preview_id": "V1",
+          "slot": "S1",
+          "width": 1440,
+          "height": 1080,
+          "layout": "single",
+          "issues": []
+        },
+        "bytes": 13610,
+        "preview_sha256": "64c3e0804f18e85d042066b5e348f7ec79d2bb341850255dc8f4030e722136a3"
+      },
+      {
+        "tool": "preview_cover_feed",
+        "args": {
+          "plan_id": "c26b054d686743f8844e5bf034a2d542",
+          "slot": "S2",
+          "title": "同一张显卡，为什么 8K 能跑、32K 就爆显存？",
+          "file": "交付/封面/bilibili/宽版.jpg"
+        },
+        "response": {
+          "preview_id": "V2",
+          "slot": "S2",
+          "width": 1920,
+          "height": 1080,
+          "layout": "single",
+          "issues": []
+        },
+        "bytes": 15382,
+        "preview_sha256": "5c570de8b07bc405e636c62dc8d04c2743ff5d384ed951b1e6ccccbadad065dc"
+      },
+      {
+        "tool": "preview_cover_feed",
+        "args": {
+          "plan_id": "c26b054d686743f8844e5bf034a2d542",
+          "slot": "S3",
+          "title": "本地模型爆显存？先查上下文",
+          "file": "交付/封面/xhs/笔记.jpg"
+        },
+        "response": {
+          "preview_id": "V3",
+          "slot": "S3",
+          "width": 1440,
+          "height": 1080,
+          "layout": "single",
+          "issues": []
+        },
+        "bytes": 10910,
+        "preview_sha256": "dfba78079cbea300ff89880b97128d85f108b7c1e82d89b215fa339eddb396ed"
+      },
+      {
+        "tool": "save_platform_covers",
+        "args": {
+          "plan_id": "c26b054d686743f8844e5bf034a2d542",
+          "selected": [
+            "V1",
+            "V2",
+            "V3"
+          ]
+        },
+        "response": {
+          "status": "saved",
+          "file": "projects/显存实验/平台标题封面.json",
+          "saved": [
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "missing": []
+        },
+        "bytes": 403
+      }
+    ],
+    "manifest": {
+      "platforms": [
+        {
+          "id": "P1",
+          "platform": "bilibili",
+          "format": "video",
+          "title": "同一张显卡，为什么 8K 能跑、32K 就爆显存？"
+        },
+        {
+          "id": "P2",
+          "platform": "xhs",
+          "format": "video",
+          "title": "本地模型爆显存？先查上下文"
+        }
+      ],
+      "covers": [
+        {
+          "owner": "P1",
+          "slot": "main",
+          "ratio": "4:3",
+          "file": "交付/封面/bilibili/主图.jpg"
+        },
+        {
+          "owner": "P1",
+          "slot": "wide",
+          "ratio": "16:9",
+          "file": "交付/封面/bilibili/宽版.jpg"
+        },
+        {
+          "owner": "P2",
+          "slot": "note",
+          "ratio": "4:3",
+          "file": "交付/封面/xhs/笔记.jpg"
+        }
+      ]
+    }
+  },
+  "replay_passed": true,
+  "combinations": 256,
+  "local_only": true,
+  "tool_schema_sha256": "419614939c2e4093b778185bc1ddbe1e44640106fa7f3a49cf0cf119ae01843f"
+}

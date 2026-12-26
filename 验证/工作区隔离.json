@@ -1,0 +1,14 @@
+{
+  "name": "title_cover",
+  "configured_tools": [
+    "get_cover_plan",
+    "preview_cover_feed",
+    "save_platform_covers"
+  ],
+  "guide_characters": 5286,
+  "guide_sha256": "44928bcce49ba31fa63639b4b067cb514a808ee52a19f0666b0432f74af09168",
+  "unconfigured_count": 0,
+  "sample_positions": 9,
+  "cross_workspace_rejected": "expired_plan",
+  "other_project_unmodified": true
+}

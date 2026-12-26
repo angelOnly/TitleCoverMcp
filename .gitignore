@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+/发布平台.json
+/projects/

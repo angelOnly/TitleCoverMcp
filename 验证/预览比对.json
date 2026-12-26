@@ -1,0 +1,101 @@
+[
+  {
+    "slot": "S1",
+    "size": [
+      490,
+      508
+    ],
+    "mean_abs_difference_255": 1.0612,
+    "source_sha256": "4604f633df938fec61bcb81718f97f9169e87f3d778b0a1d33bba80dd83b8da9",
+    "new_sha256": "6c7908cbd6e2a207ff7f77ba250ad40815b9e7824f02c8f9bc21d06372077b8e",
+    "same_runtime_sha256": "4604f633df938fec61bcb81718f97f9169e87f3d778b0a1d33bba80dd83b8da9"
+  },
+  {
+    "slot": "S2",
+    "size": [
+      332,
+      281
+    ],
+    "mean_abs_difference_255": 0.6806,
+    "source_sha256": "6c7f87b833e191d1028d75f85614faecb1e9e458883c93cf2b8e2caa39355b61",
+    "new_sha256": "96f16875ba8f26159d96dc67101e1a502aa90a305a693893ef7cf518905f24dc",
+    "same_runtime_sha256": "6c7f87b833e191d1028d75f85614faecb1e9e458883c93cf2b8e2caa39355b61"
+  },
+  {
+    "slot": "S3",
+    "size": [
+      426,
+      460
+    ],
+    "mean_abs_difference_255": 0.9833,
+    "source_sha256": "cb62901d3eff8cb17de01ab77339dc6d47a036847decf10f71709b99a284f62f",
+    "new_sha256": "8c948e1d9134a8e1909c5078a5532dcdfcca141410de113fceba9b774390569f",
+    "same_runtime_sha256": "cb62901d3eff8cb17de01ab77339dc6d47a036847decf10f71709b99a284f62f"
+  },
+  {
+    "slot": "S4",
+    "size": [
+      384,
+      628
+    ],
+    "mean_abs_difference_255": 0.9596,
+    "source_sha256": "e4495a914cd53b097259eb9051c6fffafc4be185965c635847fcc53ec4076265",
+    "new_sha256": "e593cb120d5a569d182789abed952d83b0cc42c583a037ebb44a66ec82dd51ba",
+    "same_runtime_sha256": "e4495a914cd53b097259eb9051c6fffafc4be185965c635847fcc53ec4076265"
+  },
+  {
+    "slot": "S5",
+    "size": [
+      256,
+      281
+    ],
+    "mean_abs_difference_255": 0.8787,
+    "source_sha256": "f4aaa310b36adc1d2f6fd917fa5350919d72549a754eab5fe59e0a71cda1dc66",
+    "new_sha256": "c6fcab5025349b81c57e4fc06a5904218afcebad62daeb51edba01b2e8fb5646",
+    "same_runtime_sha256": "f4aaa310b36adc1d2f6fd917fa5350919d72549a754eab5fe59e0a71cda1dc66"
+  },
+  {
+    "slot": "S6",
+    "size": [
+      193,
+      330
+    ],
+    "mean_abs_difference_255": 0.7135,
+    "source_sha256": "7a1d3b9985a5daa3cd23ce6fab6f271f953b7616c3e59be74535ef6c9538b7c0",
+    "new_sha256": "0301a91cf819afe06d1af1807213e71da59da32665b096b36f3d85478df7b71d",
+    "same_runtime_sha256": "7a1d3b9985a5daa3cd23ce6fab6f271f953b7616c3e59be74535ef6c9538b7c0"
+  },
+  {
+    "slot": "S7",
+    "size": [
+      264,
+      287
+    ],
+    "mean_abs_difference_255": 0.7359,
+    "source_sha256": "b7719a654f7d293896d053b3b34c7ded0fc38342ae13de6ec1b3ac953816ab80",
+    "new_sha256": "dc35b7708f9e4444f2a7f936445f5b4842097ef920174792a165288dcf03ce79",
+    "same_runtime_sha256": "b7719a654f7d293896d053b3b34c7ded0fc38342ae13de6ec1b3ac953816ab80"
+  },
+  {
+    "slot": "S8",
+    "size": [
+      650,
+      514
+    ],
+    "mean_abs_difference_255": 0.5191,
+    "source_sha256": "fe144a1254d12d0934decd0cf1df40e6c9e011cfc72e5b40beb19373627a6f47",
+    "new_sha256": "b475484481645654d6d5bbcc9f3de916221a5ee6ffafedbc2fc96b7c7e221969",
+    "same_runtime_sha256": "fe144a1254d12d0934decd0cf1df40e6c9e011cfc72e5b40beb19373627a6f47"
+  },
+  {
+    "slot": "S9",
+    "size": [
+      420,
+      844
+    ],
+    "mean_abs_difference_255": 0.5678,
+    "source_sha256": "0360f67be096e0fb83567ad5af42634e4d01ec761ea3dc9e54e5c3502b4bff04",
+    "new_sha256": "3c76c6a3d962d542d9e2c2d6e3bae1ec44e7db11fa99796507c6679d56a07446",
+    "same_runtime_sha256": "0360f67be096e0fb83567ad5af42634e4d01ec761ea3dc9e54e5c3502b4bff04"
+  }
+]

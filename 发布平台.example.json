@@ -1,0 +1,11 @@
+{
+  "platforms": ["bilibili", "xhs", "douyin", "shipinhao", "youtube", "youtube_shorts"],
+  "preferences": {
+    "bilibili": "突出同条件下的结果对照",
+    "xhs": "面向第一次遇到问题的人，放大操作入口",
+    "douyin": "截取关键变化发生的一刻",
+    "shipinhao": "让分享卡脱离作者介绍也能看懂",
+    "youtube": "面向中文观众，交代要查的问题与原理",
+    "youtube_shorts": "竖图突出动作，注意右侧与底部遮挡"
+  }
+}

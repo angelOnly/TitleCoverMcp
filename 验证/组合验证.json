@@ -1,0 +1,2622 @@
+[
+  {
+    "orientation": "landscape",
+    "platforms": [],
+    "slots": 0,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "youtube_shorts"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "youtube"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "shipinhao"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "douyin"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "douyin",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "youtube_shorts"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "youtube"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "shipinhao"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "douyin"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "douyin"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "landscape",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 9,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [],
+    "slots": 0,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "youtube_shorts"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "youtube"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "shipinhao"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "douyin"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "douyin",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "youtube_shorts"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "youtube"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "shipinhao"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "douyin"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "douyin"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "portrait",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 9,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [],
+    "slots": 0,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "youtube_shorts"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "youtube"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "shipinhao"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "douyin"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "douyin",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "youtube_shorts"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "youtube"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "shipinhao"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "douyin"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "douyin"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": "square",
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 9,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [],
+    "slots": 0,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "youtube_shorts"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "youtube"
+    ],
+    "slots": 1,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "shipinhao"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "douyin"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "douyin",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs"
+    ],
+    "slots": 0,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "youtube_shorts"
+    ],
+    "slots": 1,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "youtube"
+    ],
+    "slots": 1,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 2,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "shipinhao"
+    ],
+    "slots": 2,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "douyin"
+    ],
+    "slots": 2,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili"
+    ],
+    "slots": 2,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "douyin"
+    ],
+    "slots": 4,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 6,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 7,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 8,
+    "missing": []
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs"
+    ],
+    "slots": 2,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube_shorts"
+    ],
+    "slots": 3,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube"
+    ],
+    "slots": 3,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 4,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao"
+    ],
+    "slots": 4,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin"
+    ],
+    "slots": 4,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube_shorts"
+    ],
+    "slots": 5,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube"
+    ],
+    "slots": 5,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 6,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao"
+    ],
+    "slots": 6,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube_shorts"
+    ],
+    "slots": 7,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube"
+    ],
+    "slots": 7,
+    "missing": [
+      "xhs:orientation"
+    ]
+  },
+  {
+    "orientation": null,
+    "platforms": [
+      "bilibili",
+      "xhs",
+      "douyin",
+      "shipinhao",
+      "youtube",
+      "youtube_shorts"
+    ],
+    "slots": 8,
+    "missing": [
+      "xhs:orientation"
+    ]
+  }
+]

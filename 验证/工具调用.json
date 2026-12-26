@@ -1,0 +1,176 @@
+{
+  "request": "帮我把这条横屏片的 B 站和小红书标题封面检查好，保存到 projects/还伞核对。只用下面的材料，不要出新图、改视频或上传。上午我在车站租了一把伞，当天在另一台机器还伞，押金没有退。翻出记录才发现还伞那台机器显示的是离线，等机器联网，订单结束，押金才到账。只说我这次的经历。B 站标题锁定为“伞已经还了，押金怎么还没退？”，配工程里的主图.png和宽版.png；小红书配还伞记录.png，标题用“还伞押金没到账，我先查了这条记录”。",
+  "server": "title_cover",
+  "resource": [
+    {
+      "tool": "read_mcp_resource",
+      "server": "title_cover",
+      "args": {
+        "server": "title_cover",
+        "uri": "title-cover://design/guide"
+      },
+      "status": "completed"
+    }
+  ],
+  "events": [
+    {
+      "tool": "get_cover_plan",
+      "arguments": {
+        "project": "projects/还伞核对",
+        "platforms": [
+          "bilibili",
+          "xhs"
+        ],
+        "orientation": "landscape"
+      },
+      "response": {
+        "plan_id": "18ae90311f914b26b1a0e430be4c9f83",
+        "platforms": [
+          {
+            "id": "P1",
+            "platform": "bilibili",
+            "format": "video",
+            "preference": ""
+          },
+          {
+            "id": "P2",
+            "platform": "xhs",
+            "format": "video",
+            "preference": ""
+          }
+        ],
+        "slots": [
+          {
+            "owner": "P1",
+            "slot": "main",
+            "ratio": "4:3",
+            "id": "S1"
+          },
+          {
+            "owner": "P1",
+            "slot": "wide",
+            "ratio": "16:9",
+            "id": "S2"
+          },
+          {
+            "owner": "P2",
+            "slot": "note",
+            "ratio": "4:3",
+            "id": "S3"
+          }
+        ],
+        "existing": [],
+        "missing": []
+      }
+    },
+    {
+      "tool": "preview_cover_feed",
+      "arguments": {
+        "plan_id": "18ae90311f914b26b1a0e430be4c9f83",
+        "slot": "S1",
+        "title": "伞已经还了，押金怎么还没退？",
+        "file": "主图.png"
+      },
+      "response": {
+        "preview_id": "V1",
+        "slot": "S1",
+        "width": 320,
+        "height": 240,
+        "layout": "single",
+        "issues": []
+      }
+    },
+    {
+      "tool": "preview_cover_feed",
+      "arguments": {
+        "plan_id": "18ae90311f914b26b1a0e430be4c9f83",
+        "slot": "S2",
+        "title": "伞已经还了，押金怎么还没退？",
+        "file": "宽版.png"
+      },
+      "response": {
+        "preview_id": "V2",
+        "slot": "S2",
+        "width": 480,
+        "height": 270,
+        "layout": "single",
+        "issues": []
+      }
+    },
+    {
+      "tool": "preview_cover_feed",
+      "arguments": {
+        "plan_id": "18ae90311f914b26b1a0e430be4c9f83",
+        "slot": "S3",
+        "title": "还伞押金没到账，我先查了这条记录",
+        "file": "还伞记录.png"
+      },
+      "response": {
+        "preview_id": "V3",
+        "slot": "S3",
+        "width": 320,
+        "height": 240,
+        "layout": "single",
+        "issues": []
+      }
+    },
+    {
+      "tool": "save_platform_covers",
+      "arguments": {
+        "plan_id": "18ae90311f914b26b1a0e430be4c9f83",
+        "selected": [
+          "V1",
+          "V2",
+          "V3"
+        ]
+      },
+      "response": {
+        "status": "saved",
+        "file": "projects/还伞核对/平台标题封面.json",
+        "saved": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "missing": []
+      }
+    }
+  ],
+  "manifest": {
+    "platforms": [
+      {
+        "id": "P1",
+        "platform": "bilibili",
+        "format": "video",
+        "title": "伞已经还了，押金怎么还没退？"
+      },
+      {
+        "id": "P2",
+        "platform": "xhs",
+        "format": "video",
+        "title": "还伞押金没到账，我先查了这条记录"
+      }
+    ],
+    "covers": [
+      {
+        "owner": "P1",
+        "slot": "main",
+        "ratio": "4:3",
+        "file": "主图.png"
+      },
+      {
+        "owner": "P1",
+        "slot": "wide",
+        "ratio": "16:9",
+        "file": "宽版.png"
+      },
+      {
+        "owner": "P2",
+        "slot": "note",
+        "ratio": "4:3",
+        "file": "还伞记录.png"
+      }
+    ]
+  },
+  "image_blocks": 3
+}

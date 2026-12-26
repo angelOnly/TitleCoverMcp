@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "title_cover": {
+      "command": "E:\\ai\\TitleCoverMCP\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-B",
+        "-X",
+        "utf8",
+        "E:\\ai\\TitleCoverMCP\\server.py"
+      ],
+      "cwd": "E:\\ai\\TitleCoverMCP"
+    }
+  }
+}
